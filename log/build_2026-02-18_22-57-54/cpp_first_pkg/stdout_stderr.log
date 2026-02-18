@@ -1,0 +1,57 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/hello_pub_cpp.dir/src/hello_pub.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/hello_sub_cpp.dir/src/hello_sub.cpp.o[0m
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:11:1:[m[K [01;31m[Kerror: [m[Kexpected class-name before ‘[01m[K{[m[K’ token
+   11 | [01;31m[K{[m[K
+      | [01;31m[K^[m[K
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:46:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ after class definition
+   46 | }
+      |  [01;31m[K^[m[K
+      |  [32m[K;[m[K
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:[m[K In constructor ‘[01m[KHelloSubscriber::[01;32m[KHelloSubscriber[m[K()[m[K’:
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:15:7:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KHelloSubscriber[m[K’ does not have any field named ‘[01m[KNode[m[K’
+   15 |     : [01;31m[KNode[m[K("hello_subscriber_cpp")
+      |       [01;31m[K^~~~[m[K
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:18:18:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass HelloSubscriber[m[K’ has no member named ‘[01m[Kcreate_subscription[m[K’
+   18 |            this->[01;31m[Kcreate_subscription[m[K<std_msgs::msg::String>(
+      |                  [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:18:59:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K>[m[K’ token
+   18 |            this->create_subscription<std_msgs::msg::String[01;31m[K>[m[K(
+      |                                                           [01;31m[K^[m[K
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:19:17:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   19 |                 [01;35m[K"hello_topic_cpp"[m[K,
+      |                 [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:22:21:[m[K [01;31m[Kerror: [m[K‘[01m[K$HelloSubscriber[m[K’ has not been declared
+   22 |                     [01;31m[K$HelloSubscriber[m[K::topic_callback,
+      |                     [01;31m[K^~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:4[m[K:
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:[m[K In member function ‘[01m[Kvoid HelloSubscriber::[01;32m[Ktopic_callback[m[K(std_msgs::msg::String_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:36:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass HelloSubscriber[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+   36 |             this->[01;31m[Kget_logger[m[K(),
+      |                   [01;31m[K^~~~~~~~~~[m[K
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:36:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass HelloSubscriber[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:35:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   35 |         [01;31m[KRCLCPP_INFO[m[K(
+      |         [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K:
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:36:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass HelloSubscriber[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+   36 |             this->[01;31m[Kget_logger[m[K(),
+      |                   [01;31m[K^~~~~~~~~~[m[K
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:36:19:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass HelloSubscriber[m[K’ has no member named ‘[01m[Kget_logger[m[K’
+   36 |             this->[01;31m[Kget_logger[m[K(),
+      |                   [01;31m[K^~~~~~~~~~[m[K
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:[m[K In function ‘[01m[Kint[01;32m[K main[m[K(int, char**)[m[K’:
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:50:29:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K:[m[K’ token
+   50 |     rclcpp::init(argc, argv)[01;31m[K:[m[K
+      |                             [01;31m[K^[m[K
+      |                             [32m[K;[m[K
+[01m[K/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg/src/hello_sub.cpp:55:18:[m[K [01;31m[Kerror: [m[K‘[01m[Knode[m[K’ was not declared in this scope
+   55 |     rclcpp::spin([01;31m[Knode[m[K);
+      |                  [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/hello_sub_cpp.dir/build.make:76: CMakeFiles/hello_sub_cpp.dir/src/hello_sub.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/hello_sub_cpp.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+[ 75%] [32m[1mLinking CXX executable hello_pub_cpp[0m
+[ 75%] Built target hello_pub_cpp
+gmake: *** [Makefile:146: all] Error 2

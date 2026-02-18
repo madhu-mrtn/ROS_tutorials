@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-0c16871d1d87ab6dfd9e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "cpp_first_pkg",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "cpp_first_pkg_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-cpp_first_pkg_uninstall-e4f1f08f2a831295b2dc.json",
+					"name" : "cpp_first_pkg_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hello_pub_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hello_pub_cpp-fdd552e9b516c260a452.json",
+					"name" : "hello_pub_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hello_sub_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hello_sub_cpp-113d5aefa1d8e9946eb5.json",
+					"name" : "hello_sub_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-2f3e6a26de55a7c8b688.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg",
+		"source" : "/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

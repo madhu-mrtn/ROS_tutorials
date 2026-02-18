@@ -1,0 +1,63 @@
+[0.021s] Invoking command in '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg -DCMAKE_INSTALL_PREFIX=/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg
+[0.367s] -- The C compiler identification is GNU 13.3.0
+[0.594s] -- The CXX compiler identification is GNU 13.3.0
+[0.635s] -- Detecting C compiler ABI info
+[0.803s] -- Detecting C compiler ABI info - done
+[0.818s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.821s] -- Detecting C compile features
+[0.822s] -- Detecting C compile features - done
+[0.838s] -- Detecting CXX compiler ABI info
+[0.992s] -- Detecting CXX compiler ABI info - done
+[1.006s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.007s] -- Detecting CXX compile features
+[1.008s] -- Detecting CXX compile features - done
+[1.018s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.285s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.527s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.634s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.665s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.705s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.749s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.918s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.923s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.099s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[2.138s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[2.182s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.376s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[2.419s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.604s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.605s] -- Configured cppcheck include dirs: 
+[2.605s] -- Configured cppcheck exclude dirs and/or files: 
+[2.607s] -- Added test 'lint_cmake' to check CMake code style
+[2.610s] -- Added test 'uncrustify' to check C / C++ code style
+[2.610s] -- Configured uncrustify additional arguments: 
+[2.612s] -- Added test 'xmllint' to check XML markup files
+[2.618s] -- Configuring done (2.5s)
+[2.640s] -- Generating done (0.0s)
+[2.649s] -- Build files have been written to: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg
+[2.661s] Invoked command in '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg -DCMAKE_INSTALL_PREFIX=/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg
+[2.663s] Invoking command in '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg -- -j8 -l8
+[2.739s] [ 50%] [32mBuilding CXX object CMakeFiles/hello_pub_cpp.dir/src/hello_pub.cpp.o[0m
+[11.480s] [100%] [32m[1mLinking CXX executable hello_pub_cpp[0m
+[11.909s] [100%] Built target hello_pub_cpp
+[11.935s] Invoked command in '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg -- -j8 -l8
+[11.956s] Invoking command in '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg
+[11.972s] -- Install configuration: ""
+[11.973s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/ament_index/resource_index/package_run_dependencies/cpp_first_pkg
+[11.973s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/ament_index/resource_index/parent_prefix_path/cpp_first_pkg
+[11.974s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/environment/ament_prefix_path.sh
+[11.976s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/environment/ament_prefix_path.dsv
+[11.976s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/environment/path.sh
+[11.976s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/environment/path.dsv
+[11.976s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.bash
+[11.977s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.sh
+[11.977s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.zsh
+[11.977s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.dsv
+[11.978s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/package.dsv
+[11.978s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/ament_index/resource_index/packages/cpp_first_pkg
+[11.978s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/cmake/cpp_first_pkgConfig.cmake
+[11.978s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/cmake/cpp_first_pkgConfig-version.cmake
+[11.979s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/package.xml
+[11.979s] -- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/lib/cpp_first_pkg/hello_pub_cpp
+[11.982s] -- Set non-toolchain portion of runtime path of "/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/lib/cpp_first_pkg/hello_pub_cpp" to ""
+[11.985s] Invoked command in '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg

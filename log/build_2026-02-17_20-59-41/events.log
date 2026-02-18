@@ -1,0 +1,190 @@
+[0.000000] (-) TimerEvent: {}
+[0.000379] (cpp_first_pkg) JobQueued: {'identifier': 'cpp_first_pkg', 'dependencies': OrderedDict()}
+[0.000689] (cpp_first_pkg) JobStarted: {'identifier': 'cpp_first_pkg'}
+[0.018476] (cpp_first_pkg) JobProgress: {'identifier': 'cpp_first_pkg', 'progress': 'cmake'}
+[0.019341] (cpp_first_pkg) Command: {'cmd': ['/usr/bin/cmake', '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/src/cpp_first_pkg', '-DCMAKE_INSTALL_PREFIX=/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg'], 'cwd': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'madhu', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/madhu', 'OLDPWD': '/home/madhu', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1951', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'madhu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'madhu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/madhu-Inspiron-7570:@/tmp/.ICE-unix/1920,unix/madhu-Inspiron-7570:/tmp/.ICE-unix/1920', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/54e7ac63_db70_47fb_8035_236c2de1a6c0', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy'}), 'shell': False}
+[0.099592] (-) TimerEvent: {}
+[0.200074] (-) TimerEvent: {}
+[0.300411] (-) TimerEvent: {}
+[0.367924] (cpp_first_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.400542] (-) TimerEvent: {}
+[0.500858] (-) TimerEvent: {}
+[0.594619] (cpp_first_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.601007] (-) TimerEvent: {}
+[0.634855] (cpp_first_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.701137] (-) TimerEvent: {}
+[0.801528] (-) TimerEvent: {}
+[0.803259] (cpp_first_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.818504] (cpp_first_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.820998] (cpp_first_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.822087] (cpp_first_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.838650] (cpp_first_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.901672] (-) TimerEvent: {}
+[0.992457] (cpp_first_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.001810] (-) TimerEvent: {}
+[1.006901] (cpp_first_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.007431] (cpp_first_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.008542] (cpp_first_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.018979] (cpp_first_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[1.101921] (-) TimerEvent: {}
+[1.202244] (-) TimerEvent: {}
+[1.285521] (cpp_first_pkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.302350] (-) TimerEvent: {}
+[1.402804] (-) TimerEvent: {}
+[1.503052] (-) TimerEvent: {}
+[1.527762] (cpp_first_pkg) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[1.603185] (-) TimerEvent: {}
+[1.634625] (cpp_first_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[1.665167] (cpp_first_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[1.703390] (-) TimerEvent: {}
+[1.705659] (cpp_first_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.749504] (cpp_first_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.803490] (-) TimerEvent: {}
+[1.903817] (-) TimerEvent: {}
+[1.918053] (cpp_first_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.923777] (cpp_first_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.003993] (-) TimerEvent: {}
+[2.098985] (cpp_first_pkg) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[2.104265] (-) TimerEvent: {}
+[2.138417] (cpp_first_pkg) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[2.182709] (cpp_first_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.204635] (-) TimerEvent: {}
+[2.305525] (-) TimerEvent: {}
+[2.376477] (cpp_first_pkg) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[2.405619] (-) TimerEvent: {}
+[2.419262] (cpp_first_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[2.505734] (-) TimerEvent: {}
+[2.604865] (cpp_first_pkg) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.605207] (cpp_first_pkg) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[2.605401] (cpp_first_pkg) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.605845] (-) TimerEvent: {}
+[2.607252] (cpp_first_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.610587] (cpp_first_pkg) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.610915] (cpp_first_pkg) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.612433] (cpp_first_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.618075] (cpp_first_pkg) StdoutLine: {'line': b'-- Configuring done (2.5s)\n'}
+[2.640277] (cpp_first_pkg) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.649308] (cpp_first_pkg) StdoutLine: {'line': b'-- Build files have been written to: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg\n'}
+[2.661572] (cpp_first_pkg) CommandEnded: {'returncode': 0}
+[2.663505] (cpp_first_pkg) JobProgress: {'identifier': 'cpp_first_pkg', 'progress': 'build'}
+[2.663679] (cpp_first_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg', '--', '-j8', '-l8'], 'cwd': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'madhu', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/madhu', 'OLDPWD': '/home/madhu', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1951', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'madhu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'madhu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/madhu-Inspiron-7570:@/tmp/.ICE-unix/1920,unix/madhu-Inspiron-7570:/tmp/.ICE-unix/1920', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/54e7ac63_db70_47fb_8035_236c2de1a6c0', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy'}), 'shell': False}
+[2.706048] (-) TimerEvent: {}
+[2.739375] (cpp_first_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/hello_pub_cpp.dir/src/hello_pub.cpp.o\x1b[0m\n'}
+[2.806233] (-) TimerEvent: {}
+[2.906531] (-) TimerEvent: {}
+[3.007017] (-) TimerEvent: {}
+[3.107304] (-) TimerEvent: {}
+[3.207668] (-) TimerEvent: {}
+[3.308004] (-) TimerEvent: {}
+[3.408365] (-) TimerEvent: {}
+[3.508662] (-) TimerEvent: {}
+[3.609018] (-) TimerEvent: {}
+[3.709301] (-) TimerEvent: {}
+[3.809855] (-) TimerEvent: {}
+[3.910393] (-) TimerEvent: {}
+[4.010803] (-) TimerEvent: {}
+[4.111368] (-) TimerEvent: {}
+[4.212105] (-) TimerEvent: {}
+[4.312379] (-) TimerEvent: {}
+[4.412665] (-) TimerEvent: {}
+[4.512979] (-) TimerEvent: {}
+[4.613225] (-) TimerEvent: {}
+[4.713504] (-) TimerEvent: {}
+[4.813804] (-) TimerEvent: {}
+[4.914058] (-) TimerEvent: {}
+[5.014338] (-) TimerEvent: {}
+[5.114629] (-) TimerEvent: {}
+[5.214907] (-) TimerEvent: {}
+[5.315201] (-) TimerEvent: {}
+[5.415502] (-) TimerEvent: {}
+[5.515760] (-) TimerEvent: {}
+[5.616046] (-) TimerEvent: {}
+[5.716356] (-) TimerEvent: {}
+[5.816691] (-) TimerEvent: {}
+[5.917009] (-) TimerEvent: {}
+[6.017255] (-) TimerEvent: {}
+[6.117579] (-) TimerEvent: {}
+[6.217875] (-) TimerEvent: {}
+[6.318158] (-) TimerEvent: {}
+[6.418403] (-) TimerEvent: {}
+[6.518726] (-) TimerEvent: {}
+[6.619035] (-) TimerEvent: {}
+[6.719324] (-) TimerEvent: {}
+[6.819695] (-) TimerEvent: {}
+[6.920190] (-) TimerEvent: {}
+[7.021196] (-) TimerEvent: {}
+[7.121488] (-) TimerEvent: {}
+[7.221846] (-) TimerEvent: {}
+[7.322456] (-) TimerEvent: {}
+[7.423144] (-) TimerEvent: {}
+[7.523505] (-) TimerEvent: {}
+[7.623820] (-) TimerEvent: {}
+[7.724126] (-) TimerEvent: {}
+[7.824701] (-) TimerEvent: {}
+[7.925478] (-) TimerEvent: {}
+[8.025800] (-) TimerEvent: {}
+[8.126047] (-) TimerEvent: {}
+[8.226446] (-) TimerEvent: {}
+[8.327098] (-) TimerEvent: {}
+[8.427404] (-) TimerEvent: {}
+[8.527747] (-) TimerEvent: {}
+[8.628116] (-) TimerEvent: {}
+[8.728545] (-) TimerEvent: {}
+[8.829077] (-) TimerEvent: {}
+[8.929667] (-) TimerEvent: {}
+[9.030331] (-) TimerEvent: {}
+[9.130620] (-) TimerEvent: {}
+[9.231243] (-) TimerEvent: {}
+[9.331963] (-) TimerEvent: {}
+[9.432249] (-) TimerEvent: {}
+[9.532578] (-) TimerEvent: {}
+[9.633126] (-) TimerEvent: {}
+[9.734181] (-) TimerEvent: {}
+[9.835012] (-) TimerEvent: {}
+[9.935387] (-) TimerEvent: {}
+[10.035911] (-) TimerEvent: {}
+[10.136380] (-) TimerEvent: {}
+[10.236878] (-) TimerEvent: {}
+[10.337265] (-) TimerEvent: {}
+[10.437874] (-) TimerEvent: {}
+[10.538193] (-) TimerEvent: {}
+[10.638555] (-) TimerEvent: {}
+[10.738851] (-) TimerEvent: {}
+[10.839167] (-) TimerEvent: {}
+[10.939525] (-) TimerEvent: {}
+[11.039896] (-) TimerEvent: {}
+[11.140248] (-) TimerEvent: {}
+[11.240735] (-) TimerEvent: {}
+[11.341689] (-) TimerEvent: {}
+[11.442564] (-) TimerEvent: {}
+[11.480463] (cpp_first_pkg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable hello_pub_cpp\x1b[0m\n'}
+[11.542775] (-) TimerEvent: {}
+[11.643293] (-) TimerEvent: {}
+[11.743695] (-) TimerEvent: {}
+[11.844302] (-) TimerEvent: {}
+[11.909565] (cpp_first_pkg) StdoutLine: {'line': b'[100%] Built target hello_pub_cpp\n'}
+[11.935631] (cpp_first_pkg) CommandEnded: {'returncode': 0}
+[11.937302] (cpp_first_pkg) JobProgress: {'identifier': 'cpp_first_pkg', 'progress': 'install'}
+[11.944614] (-) TimerEvent: {}
+[11.955936] (cpp_first_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg'], 'cwd': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'madhu', 'XDG_SESSION_TYPE': 'x11', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/madhu', 'OLDPWD': '/home/madhu', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1951', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'madhu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'madhu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/madhu-Inspiron-7570:@/tmp/.ICE-unix/1920,unix/madhu-Inspiron-7570:/tmp/.ICE-unix/1920', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/54e7ac63_db70_47fb_8035_236c2de1a6c0', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.96', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy'}), 'shell': False}
+[11.971889] (cpp_first_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[11.973088] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/ament_index/resource_index/package_run_dependencies/cpp_first_pkg\n'}
+[11.973719] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/ament_index/resource_index/parent_prefix_path/cpp_first_pkg\n'}
+[11.974715] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/environment/ament_prefix_path.sh\n'}
+[11.975665] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/environment/ament_prefix_path.dsv\n'}
+[11.976413] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/environment/path.sh\n'}
+[11.976703] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/environment/path.dsv\n'}
+[11.977016] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.bash\n'}
+[11.977287] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.sh\n'}
+[11.977558] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.zsh\n'}
+[11.977828] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.dsv\n'}
+[11.978107] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/package.dsv\n'}
+[11.978367] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/ament_index/resource_index/packages/cpp_first_pkg\n'}
+[11.978627] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/cmake/cpp_first_pkgConfig.cmake\n'}
+[11.978886] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/cmake/cpp_first_pkgConfig-version.cmake\n'}
+[11.979163] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/share/cpp_first_pkg/package.xml\n'}
+[11.979495] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/lib/cpp_first_pkg/hello_pub_cpp\n'}
+[11.982354] (cpp_first_pkg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg/lib/cpp_first_pkg/hello_pub_cpp" to ""\n'}
+[11.985358] (cpp_first_pkg) CommandEnded: {'returncode': 0}
+[12.028637] (cpp_first_pkg) JobEnded: {'identifier': 'cpp_first_pkg', 'rc': 0}
+[12.029485] (-) EventReactorShutdown: {}

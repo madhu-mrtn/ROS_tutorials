@@ -1,0 +1,4 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/hello_pub_cpp.dir/src/hello_pub.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/hello_sub_cpp.dir/src/hello_sub.cpp.o[0m
+[ 75%] [32m[1mLinking CXX executable hello_pub_cpp[0m
+[ 75%] Built target hello_pub_cpp
