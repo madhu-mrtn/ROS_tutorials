@@ -1,0 +1,342 @@
+[0.000000] (-) TimerEvent: {}
+[0.000290] (cpp_first_pkg) JobQueued: {'identifier': 'cpp_first_pkg', 'dependencies': OrderedDict()}
+[0.000888] (cpp_first_pkg) JobStarted: {'identifier': 'cpp_first_pkg'}
+[0.016292] (cpp_first_pkg) JobProgress: {'identifier': 'cpp_first_pkg', 'progress': 'cmake'}
+[0.019113] (cpp_first_pkg) JobProgress: {'identifier': 'cpp_first_pkg', 'progress': 'build'}
+[0.019471] (cpp_first_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg', '--', '-j8', '-l8'], 'cwd': '/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'madhu', 'XDG_SESSION_TYPE': 'x11', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/madhu', 'CHROME_DESKTOP': 'code.desktop', 'TERM_PROGRAM_VERSION': '1.109.2', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '1485', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '1924', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=76960eb9572c7584c2d3a4a26995f93c', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '8394', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/media/madhu/New Volume/ROS_tutorials/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'madhu', 'JOURNAL_STREAM': '9:16694', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'madhu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/madhu-Inspiron-7570:@/tmp/.ICE-unix/1924,unix/madhu-Inspiron-7570:/tmp/.ICE-unix/1924', 'INVOCATION_ID': '34dc9ef390664479849273ddb05cea8a', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-24b2bf8e49.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/media/madhu/New Volume/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=76960eb9572c7584c2d3a4a26995f93c', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/media/madhu/New Volume/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099806] (-) TimerEvent: {}
+[0.177478] (cpp_first_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.199919] (-) TimerEvent: {}
+[0.300373] (-) TimerEvent: {}
+[0.400858] (-) TimerEvent: {}
+[0.501144] (-) TimerEvent: {}
+[0.601477] (-) TimerEvent: {}
+[0.701805] (-) TimerEvent: {}
+[0.782345] (cpp_first_pkg) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[0.801978] (-) TimerEvent: {}
+[0.881911] (cpp_first_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.902145] (-) TimerEvent: {}
+[0.903794] (cpp_first_pkg) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.968264] (cpp_first_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.002348] (-) TimerEvent: {}
+[1.015792] (cpp_first_pkg) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.102473] (-) TimerEvent: {}
+[1.202977] (-) TimerEvent: {}
+[1.245368] (cpp_first_pkg) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.250253] (cpp_first_pkg) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.303189] (-) TimerEvent: {}
+[1.403693] (-) TimerEvent: {}
+[1.469136] (cpp_first_pkg) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.503849] (-) TimerEvent: {}
+[1.604211] (-) TimerEvent: {}
+[1.663651] (cpp_first_pkg) StdoutLine: {'line': b'-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)\n'}
+[1.702194] (cpp_first_pkg) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.704322] (-) TimerEvent: {}
+[1.804696] (-) TimerEvent: {}
+[1.906189] (-) TimerEvent: {}
+[1.982135] (cpp_first_pkg) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.984801] (cpp_first_pkg) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[1.985851] (cpp_first_pkg) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.989710] (cpp_first_pkg) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.993386] (cpp_first_pkg) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.994371] (cpp_first_pkg) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.995567] (cpp_first_pkg) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.008610] (cpp_first_pkg) StdoutLine: {'line': b'-- Configuring done (1.9s)\n'}
+[2.009140] (-) TimerEvent: {}
+[2.058053] (cpp_first_pkg) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[2.078270] (cpp_first_pkg) StdoutLine: {'line': b'-- Build files have been written to: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg\n'}
+[2.110218] (-) TimerEvent: {}
+[2.211854] (-) TimerEvent: {}
+[2.292272] (cpp_first_pkg) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/hello_pub_cpp.dir/src/hello_pub.cpp.o\x1b[0m\n'}
+[2.307599] (cpp_first_pkg) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/hello_sub_cpp.dir/src/hello_sub.cpp.o\x1b[0m\n'}
+[2.312036] (-) TimerEvent: {}
+[2.414382] (-) TimerEvent: {}
+[2.520331] (-) TimerEvent: {}
+[2.620862] (-) TimerEvent: {}
+[2.722062] (-) TimerEvent: {}
+[2.823122] (-) TimerEvent: {}
+[2.923696] (-) TimerEvent: {}
+[3.024260] (-) TimerEvent: {}
+[3.126193] (-) TimerEvent: {}
+[3.227044] (-) TimerEvent: {}
+[3.331172] (-) TimerEvent: {}
+[3.433352] (-) TimerEvent: {}
+[3.540704] (-) TimerEvent: {}
+[3.642605] (-) TimerEvent: {}
+[3.743389] (-) TimerEvent: {}
+[3.844848] (-) TimerEvent: {}
+[3.962533] (-) TimerEvent: {}
+[4.065203] (-) TimerEvent: {}
+[4.167972] (-) TimerEvent: {}
+[4.269193] (-) TimerEvent: {}
+[4.370070] (-) TimerEvent: {}
+[4.471103] (-) TimerEvent: {}
+[4.571950] (-) TimerEvent: {}
+[4.673191] (-) TimerEvent: {}
+[4.773663] (-) TimerEvent: {}
+[4.875196] (-) TimerEvent: {}
+[4.975780] (-) TimerEvent: {}
+[5.078426] (-) TimerEvent: {}
+[5.178914] (-) TimerEvent: {}
+[5.279819] (-) TimerEvent: {}
+[5.380399] (-) TimerEvent: {}
+[5.480925] (-) TimerEvent: {}
+[5.581890] (-) TimerEvent: {}
+[5.682644] (-) TimerEvent: {}
+[5.783959] (-) TimerEvent: {}
+[5.887822] (-) TimerEvent: {}
+[5.995457] (-) TimerEvent: {}
+[6.095976] (-) TimerEvent: {}
+[6.197116] (-) TimerEvent: {}
+[6.298219] (-) TimerEvent: {}
+[6.398619] (-) TimerEvent: {}
+[6.499033] (-) TimerEvent: {}
+[6.599565] (-) TimerEvent: {}
+[6.699987] (-) TimerEvent: {}
+[6.800540] (-) TimerEvent: {}
+[6.900872] (-) TimerEvent: {}
+[7.001319] (-) TimerEvent: {}
+[7.101783] (-) TimerEvent: {}
+[7.202290] (-) TimerEvent: {}
+[7.302733] (-) TimerEvent: {}
+[7.403203] (-) TimerEvent: {}
+[7.506848] (-) TimerEvent: {}
+[7.608105] (-) TimerEvent: {}
+[7.708567] (-) TimerEvent: {}
+[7.809137] (-) TimerEvent: {}
+[7.909534] (-) TimerEvent: {}
+[8.009997] (-) TimerEvent: {}
+[8.110404] (-) TimerEvent: {}
+[8.212054] (-) TimerEvent: {}
+[8.312533] (-) TimerEvent: {}
+[8.414586] (-) TimerEvent: {}
+[8.515123] (-) TimerEvent: {}
+[8.616403] (-) TimerEvent: {}
+[8.716856] (-) TimerEvent: {}
+[8.819154] (-) TimerEvent: {}
+[8.920744] (-) TimerEvent: {}
+[9.023445] (-) TimerEvent: {}
+[9.124254] (-) TimerEvent: {}
+[9.227174] (-) TimerEvent: {}
+[9.328031] (-) TimerEvent: {}
+[9.431560] (-) TimerEvent: {}
+[9.535573] (-) TimerEvent: {}
+[9.639613] (-) TimerEvent: {}
+[9.741379] (-) TimerEvent: {}
+[9.846729] (-) TimerEvent: {}
+[9.952723] (-) TimerEvent: {}
+[10.057408] (-) TimerEvent: {}
+[10.161223] (-) TimerEvent: {}
+[10.270212] (-) TimerEvent: {}
+[10.539877] (-) TimerEvent: {}
+[10.641286] (-) TimerEvent: {}
+[10.742986] (-) TimerEvent: {}
+[10.845155] (-) TimerEvent: {}
+[10.953208] (-) TimerEvent: {}
+[11.053764] (-) TimerEvent: {}
+[11.158263] (-) TimerEvent: {}
+[11.259005] (-) TimerEvent: {}
+[11.364349] (-) TimerEvent: {}
+[11.479555] (-) TimerEvent: {}
+[11.581130] (-) TimerEvent: {}
+[11.688409] (-) TimerEvent: {}
+[11.788967] (-) TimerEvent: {}
+[11.899370] (-) TimerEvent: {}
+[12.003820] (-) TimerEvent: {}
+[12.108179] (-) TimerEvent: {}
+[12.213296] (-) TimerEvent: {}
+[12.313825] (-) TimerEvent: {}
+[12.427197] (-) TimerEvent: {}
+[12.529208] (-) TimerEvent: {}
+[12.629715] (-) TimerEvent: {}
+[12.730417] (-) TimerEvent: {}
+[12.835302] (-) TimerEvent: {}
+[12.939214] (-) TimerEvent: {}
+[13.039680] (-) TimerEvent: {}
+[13.140314] (-) TimerEvent: {}
+[13.245245] (-) TimerEvent: {}
+[13.348813] (-) TimerEvent: {}
+[13.453028] (-) TimerEvent: {}
+[13.555171] (-) TimerEvent: {}
+[13.655716] (-) TimerEvent: {}
+[13.758426] (-) TimerEvent: {}
+[13.861168] (-) TimerEvent: {}
+[13.961607] (-) TimerEvent: {}
+[14.061960] (-) TimerEvent: {}
+[14.164312] (-) TimerEvent: {}
+[14.265562] (-) TimerEvent: {}
+[14.372469] (-) TimerEvent: {}
+[14.475828] (-) TimerEvent: {}
+[14.576227] (-) TimerEvent: {}
+[14.684148] (-) TimerEvent: {}
+[14.788289] (-) TimerEvent: {}
+[14.889554] (-) TimerEvent: {}
+[14.991367] (-) TimerEvent: {}
+[15.158510] (-) TimerEvent: {}
+[15.281220] (-) TimerEvent: {}
+[15.386863] (-) TimerEvent: {}
+[15.489426] (-) TimerEvent: {}
+[15.600424] (-) TimerEvent: {}
+[15.711414] (-) TimerEvent: {}
+[15.812674] (-) TimerEvent: {}
+[15.925735] (-) TimerEvent: {}
+[16.052561] (-) TimerEvent: {}
+[16.153209] (-) TimerEvent: {}
+[16.254148] (-) TimerEvent: {}
+[16.357094] (-) TimerEvent: {}
+[16.458535] (-) TimerEvent: {}
+[16.559152] (-) TimerEvent: {}
+[16.660217] (-) TimerEvent: {}
+[16.761188] (-) TimerEvent: {}
+[16.861688] (-) TimerEvent: {}
+[16.962432] (-) TimerEvent: {}
+[17.063256] (-) TimerEvent: {}
+[17.163847] (-) TimerEvent: {}
+[17.265979] (-) TimerEvent: {}
+[17.369731] (-) TimerEvent: {}
+[17.472568] (-) TimerEvent: {}
+[17.573550] (-) TimerEvent: {}
+[17.683185] (-) TimerEvent: {}
+[17.783739] (-) TimerEvent: {}
+[17.884510] (-) TimerEvent: {}
+[17.985139] (-) TimerEvent: {}
+[18.087407] (-) TimerEvent: {}
+[18.190695] (-) TimerEvent: {}
+[18.291133] (-) TimerEvent: {}
+[18.392285] (-) TimerEvent: {}
+[18.496438] (-) TimerEvent: {}
+[18.596998] (-) TimerEvent: {}
+[18.699702] (-) TimerEvent: {}
+[18.800179] (-) TimerEvent: {}
+[18.901936] (-) TimerEvent: {}
+[19.003638] (-) TimerEvent: {}
+[19.104377] (-) TimerEvent: {}
+[19.204723] (-) TimerEvent: {}
+[19.305126] (-) TimerEvent: {}
+[19.406698] (-) TimerEvent: {}
+[19.507196] (-) TimerEvent: {}
+[19.607612] (-) TimerEvent: {}
+[19.708115] (-) TimerEvent: {}
+[19.808531] (-) TimerEvent: {}
+[19.909019] (-) TimerEvent: {}
+[20.009326] (-) TimerEvent: {}
+[20.101547] (cpp_first_pkg) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking CXX executable hello_pub_cpp\x1b[0m\n'}
+[20.110020] (-) TimerEvent: {}
+[20.210389] (-) TimerEvent: {}
+[20.311179] (-) TimerEvent: {}
+[20.411864] (-) TimerEvent: {}
+[20.512550] (-) TimerEvent: {}
+[20.614305] (-) TimerEvent: {}
+[20.715202] (-) TimerEvent: {}
+[20.817462] (-) TimerEvent: {}
+[20.921374] (-) TimerEvent: {}
+[21.021907] (-) TimerEvent: {}
+[21.040973] (cpp_first_pkg) StdoutLine: {'line': b'[ 75%] Built target hello_pub_cpp\n'}
+[21.122045] (-) TimerEvent: {}
+[21.222406] (-) TimerEvent: {}
+[21.322774] (-) TimerEvent: {}
+[21.423114] (-) TimerEvent: {}
+[21.523517] (-) TimerEvent: {}
+[21.623853] (-) TimerEvent: {}
+[21.724157] (-) TimerEvent: {}
+[21.824447] (-) TimerEvent: {}
+[21.924863] (-) TimerEvent: {}
+[22.025391] (-) TimerEvent: {}
+[22.125731] (-) TimerEvent: {}
+[22.226366] (-) TimerEvent: {}
+[22.326893] (-) TimerEvent: {}
+[22.427215] (-) TimerEvent: {}
+[22.527545] (-) TimerEvent: {}
+[22.627995] (-) TimerEvent: {}
+[22.728392] (-) TimerEvent: {}
+[22.829173] (-) TimerEvent: {}
+[22.930024] (-) TimerEvent: {}
+[23.030628] (-) TimerEvent: {}
+[23.131200] (-) TimerEvent: {}
+[23.231616] (-) TimerEvent: {}
+[23.332192] (-) TimerEvent: {}
+[23.432787] (-) TimerEvent: {}
+[23.533278] (-) TimerEvent: {}
+[23.633619] (-) TimerEvent: {}
+[23.733918] (-) TimerEvent: {}
+[23.834314] (-) TimerEvent: {}
+[23.934805] (-) TimerEvent: {}
+[24.035228] (-) TimerEvent: {}
+[24.135552] (-) TimerEvent: {}
+[24.235872] (-) TimerEvent: {}
+[24.336188] (-) TimerEvent: {}
+[24.436663] (-) TimerEvent: {}
+[24.536991] (-) TimerEvent: {}
+[24.637513] (-) TimerEvent: {}
+[24.738020] (-) TimerEvent: {}
+[24.838451] (-) TimerEvent: {}
+[24.939385] (-) TimerEvent: {}
+[25.039856] (-) TimerEvent: {}
+[25.140327] (-) TimerEvent: {}
+[25.240804] (-) TimerEvent: {}
+[25.341185] (-) TimerEvent: {}
+[25.441682] (-) TimerEvent: {}
+[25.542188] (-) TimerEvent: {}
+[25.642499] (-) TimerEvent: {}
+[25.742792] (-) TimerEvent: {}
+[25.843157] (-) TimerEvent: {}
+[25.943469] (-) TimerEvent: {}
+[26.043844] (-) TimerEvent: {}
+[26.144250] (-) TimerEvent: {}
+[26.244810] (-) TimerEvent: {}
+[26.345346] (-) TimerEvent: {}
+[26.445765] (-) TimerEvent: {}
+[26.546176] (-) TimerEvent: {}
+[26.646626] (-) TimerEvent: {}
+[26.747130] (-) TimerEvent: {}
+[26.847628] (-) TimerEvent: {}
+[26.948036] (-) TimerEvent: {}
+[27.048421] (-) TimerEvent: {}
+[27.148792] (-) TimerEvent: {}
+[27.249103] (-) TimerEvent: {}
+[27.349414] (-) TimerEvent: {}
+[27.449778] (-) TimerEvent: {}
+[27.550141] (-) TimerEvent: {}
+[27.650449] (-) TimerEvent: {}
+[27.750823] (-) TimerEvent: {}
+[27.851129] (-) TimerEvent: {}
+[27.951447] (-) TimerEvent: {}
+[28.039117] (cpp_first_pkg) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable hello_sub_cpp\x1b[0m\n'}
+[28.051636] (-) TimerEvent: {}
+[28.152110] (-) TimerEvent: {}
+[28.252768] (-) TimerEvent: {}
+[28.353717] (-) TimerEvent: {}
+[28.454216] (-) TimerEvent: {}
+[28.554694] (-) TimerEvent: {}
+[28.655060] (-) TimerEvent: {}
+[28.755797] (-) TimerEvent: {}
+[28.857153] (-) TimerEvent: {}
+[28.954220] (cpp_first_pkg) StdoutLine: {'line': b'[100%] Built target hello_sub_cpp\n'}
+[28.957230] (-) TimerEvent: {}
+[28.987161] (cpp_first_pkg) CommandEnded: {'returncode': 0}
+[28.989886] (cpp_first_pkg) JobProgress: {'identifier': 'cpp_first_pkg', 'progress': 'install'}
+[29.011614] (cpp_first_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg'], 'cwd': '/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'madhu', 'XDG_SESSION_TYPE': 'x11', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/madhu', 'CHROME_DESKTOP': 'code.desktop', 'TERM_PROGRAM_VERSION': '1.109.2', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '1485', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '1924', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=76960eb9572c7584c2d3a4a26995f93c', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '8394', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/media/madhu/New Volume/ROS_tutorials/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'madhu', 'JOURNAL_STREAM': '9:16694', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'madhu', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'WINDOWPATH': '2', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/madhu-Inspiron-7570:@/tmp/.ICE-unix/1924,unix/madhu-Inspiron-7570:/tmp/.ICE-unix/1924', 'INVOCATION_ID': '34dc9ef390664479849273ddb05cea8a', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-24b2bf8e49.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/media/madhu/New Volume/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=76960eb9572c7584c2d3a4a26995f93c', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'CMAKE_PREFIX_PATH': '/media/madhu/New Volume/ROS_tutorials/ros2_ws/install/cpp_first_pkg:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[29.038740] (cpp_first_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[29.039255] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/ament_index/resource_index/package_run_dependencies/cpp_first_pkg\n'}
+[29.039476] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/ament_index/resource_index/parent_prefix_path/cpp_first_pkg\n'}
+[29.041400] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/environment/ament_prefix_path.sh\n'}
+[29.041849] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/environment/ament_prefix_path.dsv\n'}
+[29.042043] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/environment/path.sh\n'}
+[29.042208] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/environment/path.dsv\n'}
+[29.042338] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.bash\n'}
+[29.042491] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.sh\n'}
+[29.042624] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.zsh\n'}
+[29.042737] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/local_setup.dsv\n'}
+[29.042850] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/package.dsv\n'}
+[29.042963] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/ament_index/resource_index/packages/cpp_first_pkg\n'}
+[29.043123] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/cmake/cpp_first_pkgConfig.cmake\n'}
+[29.043275] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/cmake/cpp_first_pkgConfig-version.cmake\n'}
+[29.043393] (cpp_first_pkg) StdoutLine: {'line': b'-- Up-to-date: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/share/cpp_first_pkg/package.xml\n'}
+[29.057411] (-) TimerEvent: {}
+[29.066901] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/lib/cpp_first_pkg/hello_pub_cpp\n'}
+[29.073406] (cpp_first_pkg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/lib/cpp_first_pkg/hello_pub_cpp" to ""\n'}
+[29.073922] (cpp_first_pkg) StdoutLine: {'line': b'-- Installing: /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/lib/cpp_first_pkg/hello_sub_cpp\n'}
+[29.085242] (cpp_first_pkg) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg/lib/cpp_first_pkg/hello_sub_cpp" to ""\n'}
+[29.090131] (cpp_first_pkg) CommandEnded: {'returncode': 0}
+[29.134416] (cpp_first_pkg) JobEnded: {'identifier': 'cpp_first_pkg', 'rc': 0}
+[29.136443] (-) EventReactorShutdown: {}

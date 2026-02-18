@@ -98,13 +98,13 @@
 		{
 			"backtrace" : 9,
 			"isGenerated" : true,
-			"path" : "/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg/CMakeFiles/cpp_first_pkg_uninstall",
+			"path" : "/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg/CMakeFiles/cpp_first_pkg_uninstall",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
-			"path" : "/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg/CMakeFiles/cpp_first_pkg_uninstall.rule",
+			"path" : "/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg/CMakeFiles/cpp_first_pkg_uninstall.rule",
 			"sourceGroupIndex" : 1
 		}
 	],

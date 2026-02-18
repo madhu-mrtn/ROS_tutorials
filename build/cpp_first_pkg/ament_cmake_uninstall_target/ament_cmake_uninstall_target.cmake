@@ -2,7 +2,7 @@
 # ament_cmake_core/cmake/uninstall_target/ament_cmake_uninstall_target.cmake.in
 
 function(ament_cmake_uninstall_target_remove_empty_directories path)
-  set(install_space "/media/madhu/New Volume1/ROS_tutorials/ros2_ws/install/cpp_first_pkg")
+  set(install_space "/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/install/cpp_first_pkg")
   if(install_space STREQUAL "")
     message(FATAL_ERROR "The CMAKE_INSTALL_PREFIX variable must not be empty")
   endif()
@@ -29,7 +29,7 @@ function(ament_cmake_uninstall_target_remove_empty_directories path)
 endfunction()
 
 # uninstall files installed using the standard install() function
-set(install_manifest "/media/madhu/New Volume1/ROS_tutorials/ros2_ws/build/cpp_first_pkg/install_manifest.txt")
+set(install_manifest "/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg/install_manifest.txt")
 if(NOT EXISTS "${install_manifest}")
   message(FATAL_ERROR "Cannot find install manifest: ${install_manifest}")
 endif()

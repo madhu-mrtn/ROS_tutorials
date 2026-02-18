@@ -1,0 +1,5 @@
+[0.031s] Invoking command in '/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg -- -j8 -l8
+[0.135s] [0mCMake Error: The source directory "/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/src/cpp_first_pkg" does not exist.
+[0.135s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.144s] gmake: *** [Makefile:308: cmake_check_build_system] Error 1
+[0.151s] Invoked command in '/media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /media/madhu/New Volume/ros_tutorials_new/ROS_tutorials/build/cpp_first_pkg -- -j8 -l8
